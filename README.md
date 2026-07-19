@@ -105,7 +105,7 @@ Skill 名称：`check-social-content-compliance`
 
 ```text
 请从这个 GitHub 地址安装 Skill：
-https://github.com/lykbb/-skill/tree/main/skills/check-social-content-compliance
+https://github.com/lykbb/xiaohongshu-douyin-check/tree/main/skills/check-social-content-compliance
 ```
 
 Codex 的 Skill 安装器会把它安装到：
@@ -128,7 +128,7 @@ ${CODEX_HOME}/skills/check-social-content-compliance
 
 ```bash
 python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo lykbb/-skill \
+  --repo lykbb/xiaohongshu-douyin-check \
   --path skills/check-social-content-compliance
 ```
 
@@ -139,7 +139,7 @@ python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/inst
 macOS 或 Linux：
 
 ```bash
-git clone https://github.com/lykbb/-skill.git codex-social-compliance-skill
+git clone https://github.com/lykbb/xiaohongshu-douyin-check.git codex-social-compliance-skill
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R codex-social-compliance-skill/skills/check-social-content-compliance \
   "${CODEX_HOME:-$HOME/.codex}/skills/"
